@@ -59,6 +59,7 @@ nav:
       - Overview: learn.md
       - RF Filters & Noise Floor: rf-filters.md
       - RAK 1W Booster Power Test: diy-rak1watt.md
+      - Companion Battery Runtime: battery-runtime.md
       - MeshCore vs Meshtastic: meshcore-vs-meshtastic.md
   - Network Coverage: network.md
   - Resources: resources.md

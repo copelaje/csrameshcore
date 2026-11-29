@@ -29,6 +29,8 @@ Credit-card sized and only 6.5mm thick, the T1000-E packs a full LoRa radio, GPS
 **Pros:** Ultra compact, waterproof (IP65), GPS built-in, long battery life  
 **Cons:** Ships with Meshtastic firmware - requires reflashing for MeshCore; no display
 
+See the [Companion Battery Runtime Test](battery-runtime.md) for real-world runtime on stock and power saving firmware.
+
 **Buy:** [Amazon](https://www.amazon.com/SenseCAP-Card-Tracker-T1000-Meshtastic/dp/B0DJ6KGXKB?tag=csrameshcore-20) · [Seeed Studio](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)
 
 ---

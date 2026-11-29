@@ -16,6 +16,10 @@ Looking for what to buy? The [Hardware Guide](hardware.md) keeps things short an
 
     Spectrum analyzer comparison of battery, USB, and external 5V power - and why USB alone can't keep the 1W amplifier at full output.
 
+- **[Companion Battery Runtime Test](battery-runtime.md)**
+
+    Three companions, one full charge each: a stock T1000-E, a T1000-E on EasySkyMesh power saving firmware, and a Heltec Mesh Node T1. Plus why lithium voltage curves look the way they do.
+
 - **[MeshCore vs Meshtastic for EmComm](meshcore-vs-meshtastic.md)**
 
     A technical look at why MeshCore is the better fit for emergency communications, from routing and hop limits to delivery confirmation and airtime.
